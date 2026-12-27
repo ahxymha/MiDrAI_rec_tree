@@ -6,7 +6,7 @@ on:
 env:
   SYNC_URL: "https://gitlab.com/OrangeFox/sync.git"
   MANIFEST_BRANCH: "9.0"
-  DEVICE_TREE_URL: "ahxymha/MiDrAI_rec_tree"
+  DEVICE_TREE_URL: "https://github.com/ahxymha/MiDrAI_rec_tree"
   BUILD_TARGET: "recovery"
 
 jobs:
